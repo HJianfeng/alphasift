@@ -12,7 +12,7 @@ name: Track record
 
 on:
   schedule:
-    - cron: "30 10 * * 1-5" # asia: 18:30 Beijing, after CN/HK/JP/KR/TW (and IN at 18:00) close
+    # A-share screening and Feishu brief run from the DSA 16:45 pipeline.
     - cron: "30 22 * * 1-5" # us: 06:30 Beijing the next morning
   workflow_dispatch:
     inputs:
